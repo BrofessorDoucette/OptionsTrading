@@ -1,0 +1,170 @@
+[
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DABSL_CONSUME_DLL -DPROTOBUF_USE_DLLS -IC:\\Dev\\OptionsTrading\\EarningsBot\\include -I\"C:\\TWS API\\source\\CppClient\\intel\\LIBRARY\\src\" -I\"C:\\TWS API\\source\\CppClient\\client\" -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src -external:IC:\\Users\\brofe\\.vcpkg-clion\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\EarningsBot.dir\\main.cpp.obj /FdCMakeFiles\\EarningsBot.dir\\ /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\main.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/main.cpp",
+  "output": "CMakeFiles/EarningsBot.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\src\\c4\\yml\\common.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src\\c4\\yml\\common.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/src/c4/yml/common.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/src/c4/yml/common.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\src\\c4\\yml\\node.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src\\c4\\yml\\node.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/src/c4/yml/node.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/src/c4/yml/node.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\src\\c4\\yml\\node_type.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src\\c4\\yml\\node_type.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/src/c4/yml/node_type.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/src/c4/yml/node_type.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\src\\c4\\yml\\parse.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src\\c4\\yml\\parse.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/src/c4/yml/parse.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/src/c4/yml/parse.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\src\\c4\\yml\\preprocess.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src\\c4\\yml\\preprocess.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/src/c4/yml/preprocess.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/src/c4/yml/preprocess.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\src\\c4\\yml\\reference_resolver.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src\\c4\\yml\\reference_resolver.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/src/c4/yml/reference_resolver.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/src/c4/yml/reference_resolver.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\src\\c4\\yml\\tag.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src\\c4\\yml\\tag.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/src/c4/yml/tag.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/src/c4/yml/tag.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\src\\c4\\yml\\tree.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src\\c4\\yml\\tree.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/src/c4/yml/tree.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/src/c4/yml/tree.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\src\\c4\\yml\\version.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src\\c4\\yml\\version.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/src/c4/yml/version.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/src/c4/yml/version.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\ext\\c4core\\src\\c4\\base64.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\base64.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/base64.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/ext/c4core/src/c4/base64.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\ext\\c4core\\src\\c4\\char_traits.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\char_traits.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/char_traits.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/ext/c4core/src/c4/char_traits.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\ext\\c4core\\src\\c4\\error.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\error.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/error.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/ext/c4core/src/c4/error.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\ext\\c4core\\src\\c4\\format.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\format.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/format.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/ext/c4core/src/c4/format.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\ext\\c4core\\src\\c4\\language.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\language.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/language.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/ext/c4core/src/c4/language.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\ext\\c4core\\src\\c4\\memory_resource.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\memory_resource.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/memory_resource.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/ext/c4core/src/c4/memory_resource.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\ext\\c4core\\src\\c4\\memory_util.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\memory_util.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/memory_util.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/ext/c4core/src/c4/memory_util.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\ext\\c4core\\src\\c4\\utf.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\utf.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/utf.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/ext/c4core/src/c4/utf.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\src -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\ryml.dir\\ext\\c4core\\src\\c4\\version.cpp.obj /FdCMakeFiles\\ryml.dir\\ryml.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\version.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/version.cpp",
+  "output": "external/rapidyaml/CMakeFiles/ryml.dir/ext/c4core/src/c4/version.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml/subprojects/c4core/build",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\c4core.dir\\src\\c4\\base64.cpp.obj /FdCMakeFiles\\c4core.dir\\c4core.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\base64.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/base64.cpp",
+  "output": "external/rapidyaml/subprojects/c4core/build/CMakeFiles/c4core.dir/src/c4/base64.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml/subprojects/c4core/build",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\c4core.dir\\src\\c4\\char_traits.cpp.obj /FdCMakeFiles\\c4core.dir\\c4core.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\char_traits.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/char_traits.cpp",
+  "output": "external/rapidyaml/subprojects/c4core/build/CMakeFiles/c4core.dir/src/c4/char_traits.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml/subprojects/c4core/build",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\c4core.dir\\src\\c4\\error.cpp.obj /FdCMakeFiles\\c4core.dir\\c4core.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\error.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/error.cpp",
+  "output": "external/rapidyaml/subprojects/c4core/build/CMakeFiles/c4core.dir/src/c4/error.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml/subprojects/c4core/build",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\c4core.dir\\src\\c4\\format.cpp.obj /FdCMakeFiles\\c4core.dir\\c4core.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\format.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/format.cpp",
+  "output": "external/rapidyaml/subprojects/c4core/build/CMakeFiles/c4core.dir/src/c4/format.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml/subprojects/c4core/build",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\c4core.dir\\src\\c4\\language.cpp.obj /FdCMakeFiles\\c4core.dir\\c4core.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\language.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/language.cpp",
+  "output": "external/rapidyaml/subprojects/c4core/build/CMakeFiles/c4core.dir/src/c4/language.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml/subprojects/c4core/build",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\c4core.dir\\src\\c4\\memory_resource.cpp.obj /FdCMakeFiles\\c4core.dir\\c4core.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\memory_resource.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/memory_resource.cpp",
+  "output": "external/rapidyaml/subprojects/c4core/build/CMakeFiles/c4core.dir/src/c4/memory_resource.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml/subprojects/c4core/build",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\c4core.dir\\src\\c4\\memory_util.cpp.obj /FdCMakeFiles\\c4core.dir\\c4core.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\memory_util.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/memory_util.cpp",
+  "output": "external/rapidyaml/subprojects/c4core/build/CMakeFiles/c4core.dir/src/c4/memory_util.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml/subprojects/c4core/build",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\c4core.dir\\src\\c4\\utf.cpp.obj /FdCMakeFiles\\c4core.dir\\c4core.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\utf.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/utf.cpp",
+  "output": "external/rapidyaml/subprojects/c4core/build/CMakeFiles/c4core.dir/src/c4/utf.cpp.obj"
+},
+{
+  "directory": "C:/Dev/OptionsTrading/EarningsBot/build/release/external/rapidyaml/subprojects/c4core/build",
+  "command": "C:\\PROGRA~1\\MICROS~3\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1436~1.325\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP  -IC:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /FoCMakeFiles\\c4core.dir\\src\\c4\\version.cpp.obj /FdCMakeFiles\\c4core.dir\\c4core.pdb /FS -c C:\\Dev\\OptionsTrading\\EarningsBot\\external\\rapidyaml\\ext\\c4core\\src\\c4\\version.cpp",
+  "file": "C:/Dev/OptionsTrading/EarningsBot/external/rapidyaml/ext/c4core/src/c4/version.cpp",
+  "output": "external/rapidyaml/subprojects/c4core/build/CMakeFiles/c4core.dir/src/c4/version.cpp.obj"
+}
+]

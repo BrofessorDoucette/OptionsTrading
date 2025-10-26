@@ -1,0 +1,192 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.29"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						4
+					]
+				},
+				{
+					"build" : "external/rapidyaml",
+					"childIndexes" : 
+					[
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-external.rapidyaml-Release-784e618aa3e418305676.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "external/rapidyaml",
+					"targetIndexes" : 
+					[
+						5,
+						6,
+						7
+					]
+				},
+				{
+					"build" : "external/rapidyaml/subprojects/c4core/build",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-external.rapidyaml.subprojects.c4core.build-Release-91c1c3ce9d762c48bf9a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 2,
+					"source" : "external/rapidyaml/ext/c4core",
+					"targetIndexes" : 
+					[
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "EarningsBot",
+					"targetIndexes" : 
+					[
+						0,
+						4
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						2
+					],
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "ryml",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						5,
+						6,
+						7
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "c4core",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "EarningsBot::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EarningsBot-Release-780f3a53fe43f084583b.json",
+					"name" : "EarningsBot",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "c4core::@48569c4e3cf2c3c5c8e4",
+					"jsonFile" : "target-c4core-Release-c80a63cf4232dfa10806.json",
+					"name" : "c4core",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "c4core-amalgamate::@48569c4e3cf2c3c5c8e4",
+					"jsonFile" : "target-c4core-amalgamate-Release-be712ff1beb825bb941c.json",
+					"name" : "c4core-amalgamate",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "c4core-clang-tidy::@48569c4e3cf2c3c5c8e4",
+					"jsonFile" : "target-c4core-clang-tidy-Release-bf8b96b4b57ea949f6b0.json",
+					"name" : "c4core-clang-tidy",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "copy_config::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-copy_config-Release-038d12b2b080d0aa15bb.json",
+					"name" : "copy_config",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ryml::@0edff2bbec02190e54f2",
+					"jsonFile" : "target-ryml-Release-1f5b9809d7cc7a7fe0b7.json",
+					"name" : "ryml",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ryml-clang-tidy::@0edff2bbec02190e54f2",
+					"jsonFile" : "target-ryml-clang-tidy-Release-8a8cefb970f9d887bcdf.json",
+					"name" : "ryml-clang-tidy",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ryml-uninstall::@0edff2bbec02190e54f2",
+					"jsonFile" : "target-ryml-uninstall-Release-65f89e647dd41f2705ce.json",
+					"name" : "ryml-uninstall",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Dev/OptionsTrading/EarningsBot/build/release",
+		"source" : "C:/Dev/OptionsTrading/EarningsBot"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

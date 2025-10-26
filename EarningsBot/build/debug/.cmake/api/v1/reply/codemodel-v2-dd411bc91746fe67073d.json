@@ -1,0 +1,192 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.29"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						4
+					]
+				},
+				{
+					"build" : "external/rapidyaml",
+					"childIndexes" : 
+					[
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-external.rapidyaml-Debug-49cc9dabd8d0a2c0d2c5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "external/rapidyaml",
+					"targetIndexes" : 
+					[
+						5,
+						6,
+						7
+					]
+				},
+				{
+					"build" : "external/rapidyaml/subprojects/c4core/build",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-external.rapidyaml.subprojects.c4core.build-Debug-9ac2e953001d2d9ad86f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 2,
+					"source" : "external/rapidyaml/ext/c4core",
+					"targetIndexes" : 
+					[
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "EarningsBot",
+					"targetIndexes" : 
+					[
+						0,
+						4
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						2
+					],
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "ryml",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						5,
+						6,
+						7
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "c4core",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "EarningsBot::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-EarningsBot-Debug-6bbd73b8a506932f943a.json",
+					"name" : "EarningsBot",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "c4core::@48569c4e3cf2c3c5c8e4",
+					"jsonFile" : "target-c4core-Debug-04595c94d1b404554f93.json",
+					"name" : "c4core",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "c4core-amalgamate::@48569c4e3cf2c3c5c8e4",
+					"jsonFile" : "target-c4core-amalgamate-Debug-572f1c11d419c08b9177.json",
+					"name" : "c4core-amalgamate",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "c4core-clang-tidy::@48569c4e3cf2c3c5c8e4",
+					"jsonFile" : "target-c4core-clang-tidy-Debug-74b8224b8095ba551a05.json",
+					"name" : "c4core-clang-tidy",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "copy_config::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-copy_config-Debug-fe86e7c5df90588923c5.json",
+					"name" : "copy_config",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ryml::@0edff2bbec02190e54f2",
+					"jsonFile" : "target-ryml-Debug-27158a20b5932ff9e48a.json",
+					"name" : "ryml",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ryml-clang-tidy::@0edff2bbec02190e54f2",
+					"jsonFile" : "target-ryml-clang-tidy-Debug-8a574dd2af753e7a3bda.json",
+					"name" : "ryml-clang-tidy",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ryml-uninstall::@0edff2bbec02190e54f2",
+					"jsonFile" : "target-ryml-uninstall-Debug-0a9d67831de64aefeee2.json",
+					"name" : "ryml-uninstall",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Dev/OptionsTrading/EarningsBot/build/debug",
+		"source" : "C:/Dev/OptionsTrading/EarningsBot"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

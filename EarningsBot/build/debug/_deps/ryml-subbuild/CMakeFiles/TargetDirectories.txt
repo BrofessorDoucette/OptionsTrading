@@ -1,0 +1,3 @@
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/CMakeFiles/ryml-populate.dir
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/CMakeFiles/edit_cache.dir
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/CMakeFiles/rebuild_cache.dir

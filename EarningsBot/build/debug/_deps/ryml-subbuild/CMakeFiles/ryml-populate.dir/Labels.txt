@@ -1,0 +1,14 @@
+# Target labels
+ ryml-populate
+# Source files and their labels
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/CMakeFiles/ryml-populate
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/CMakeFiles/ryml-populate.rule
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/CMakeFiles/ryml-populate-complete.rule
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/ryml-populate-prefix/src/ryml-populate-stamp/ryml-populate-build.rule
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/ryml-populate-prefix/src/ryml-populate-stamp/ryml-populate-configure.rule
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/ryml-populate-prefix/src/ryml-populate-stamp/ryml-populate-download.rule
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/ryml-populate-prefix/src/ryml-populate-stamp/ryml-populate-install.rule
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/ryml-populate-prefix/src/ryml-populate-stamp/ryml-populate-mkdir.rule
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/ryml-populate-prefix/src/ryml-populate-stamp/ryml-populate-patch.rule
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/ryml-populate-prefix/src/ryml-populate-stamp/ryml-populate-test.rule
+C:/Dev/OptionsTrading/EarningsBot/build/debug/_deps/ryml-subbuild/ryml-populate-prefix/src/ryml-populate-stamp/ryml-populate-update.rule
